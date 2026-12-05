@@ -1,0 +1,6 @@
+[package]
+name = "reelpack"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A local archive for versions of a production folder"
