@@ -26,6 +26,7 @@ python3 scripts/verify.py target/debug/reelpack
 
 The verifier compares SHA-256 hashes for every file before and after restore and measures the result against one standard ZIP of the same three versions.
 
+- [Archive size, packing and single-clip restore benchmarks](docs/BENCHMARKS.md)
 - [Fixture plan and reproducible demo](docs/DEMO.md)
 - [Archive bytes, checksums and implementation limits](docs/FORMAT.md)
 - [Next milestones and success checks](docs/ROADMAP.md)
